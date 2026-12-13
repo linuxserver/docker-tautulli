@@ -5,7 +5,7 @@ alpine-baselayout       3.7.2-r1          apk
 alpine-baselayout-data  3.7.2-r1          apk                      
 alpine-keys             2.6-r0            apk                      
 alpine-release          3.24.4-r0         apk                      
-apk-tools               3.0.11-r0         apk                      
+apk-tools               3.0.12-r0         apk                      
 autocommand             2.2.2             python                   
 backports-tarfile       1.2.0             python                   
 bash                    5.3.9-r1          apk                      
@@ -41,7 +41,7 @@ jaraco-context          6.1.0             python
 jaraco-functools        4.4.0             python                   
 jaraco-text             4.0.0             python                   
 jq                      1.8.2-r0          apk                      
-libapk                  3.0.11-r0         apk                      
+libapk                  3.0.12-r0         apk                      
 libattr                 2.5.2-r2          apk                      
 libbsd                  0.12.2-r0         apk                      
 libbz2                  1.0.8-r6          apk                      
